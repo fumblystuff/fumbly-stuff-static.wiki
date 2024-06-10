@@ -1,1 +1,1 @@
-Welcome to the fumbly-stuff-static wiki!
+Welcome to the Fumbly Stuff Product Wiki
